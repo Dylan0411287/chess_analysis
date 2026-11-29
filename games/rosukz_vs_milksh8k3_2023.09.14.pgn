@@ -1,0 +1,35 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2023.09.14"]
+[Round "-"]
+[White "rosukz"]
+[Black "milksh8k3"]
+[Result "1-0"]
+[CurrentPosition "R3k3/7p/4K3/p5pr/8/P7/3p4/8 b - -"]
+[Timezone "UTC"]
+[ECO "C45"]
+[ECOUrl "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4"]
+[UTCDate "2023.09.14"]
+[UTCTime "18:03:44"]
+[WhiteElo "770"]
+[BlackElo "818"]
+[TimeControl "600"]
+[Termination "rosukz won by checkmate"]
+[StartTime "18:03:44"]
+[EndDate "2023.09.14"]
+[EndTime "18:11:22"]
+[Link "https://www.chess.com/analysis/game/live/88453761439/analysis?move=81"]
+[WhiteUrl "https://images.chesscomfiles.com/uploads/v1/user/125390668.28578529.50x50o.f719063ae788.jpg"]
+[WhiteCountry "317"]
+[WhiteTitle ""]
+[BlackUrl "https://www.chess.com/bundles/web/images/noavatar_l.84a92436.gif"]
+[BlackCountry "164"]
+[BlackTitle ""]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. Nc3 c6 7. Qe5+ Qe7 8.
+Qxe7+ Bxe7 9. e5 Nd5 10. Nxd5 cxd5 11. Bd3 O-O 12. Bf4 Re8 13. O-O-O a5 14. a3
+b6 15. g4 Bh4 16. Be3 Rxe5 17. Bd4 Re7 18. Rde1 Rxe1+ 19. Rxe1 g6 20. Bxb6 d6
+21. Bd4 Bxg4 22. Bc3 Bxf2 23. Rf1 Be3+ 24. Bd2 Bxd2+ 25. Kxd2 Re8 26. Bb5 Rb8
+27. Be2 Bxe2 28. Kxe2 Rxb2 29. Rf6 Rxc2+ 30. Kd3 Rxh2 31. Rxd6 Rh5 32. Kd4 f5
+33. Ke5 Kg7 34. Rd7+ Kh6 35. Kf4 g5+ 36. Kxf5 d4 37. Rd6+ Kg7 38. Rd7+ Kf8 39.
+Kf6 Ke8 40. Ra7 d3 $6 41. Ke6 $9 d2 $4 42. Ra8# 1-0

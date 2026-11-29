@@ -1,0 +1,5 @@
+.venv/
+engine/
+__pycache__/
+games/*
+!games/rosukz_vs_milksh8k3_2023.09.14.pgn
