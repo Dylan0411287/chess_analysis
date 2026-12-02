@@ -1,15 +1,17 @@
 import chess
 import chess.engine
 import chess.pgn
+from accuracy import win_percent, move_accuracy, game_accuracy
 
 stockfish_path = "engine/stockfish-windows-x86-64-universal/stockfish/stockfish-windows-x86-64-universal.exe"
-pgn_path = "games/rosukz_vs_milksh8k3_2023.09.14.pgn"
-limit = chess.engine.Limit(depth=16)
+pgn_path = "games/milksh8k3_vs_TNwertik216111_2026.12.01.pgn"
+limit = chess.engine.Limit(depth=18)
 
 def format_score(score):
-    # Turn a Stockfish score into text , for example +0.50 or M2
+    """Turn a Stockfish score into text like +0.35, M3 or #."""
     if score.is_mate():
-        return f"M{score.mate()}"
+        mate_in = score.mate()
+        return "#" if mate_in == 0 else f"M{mate_in}"
     return f"{score.score() / 100:+.2f}"
 
 
@@ -32,6 +34,8 @@ engine.quit()
 
 # 4 - Walk through the game and print basic analysis
 board = game.board()
+move_results = []  # list of (side, accuracy)
+
 for i, move in enumerate(moves):
     before = analyses[i]
     after = analyses[i + 1]
@@ -40,14 +44,27 @@ for i, move in enumerate(moves):
     played = board.san(move)
     best = board.san(before["pv"][0]) if "pv" in before else "-"
 
-    # score from White's view, mate is counted as a huge number
-    cp_before = before["score"].white().score(mate_score=10000)
-    cp_after = after["score"].white().score(mate_score=10000)
-    # How much the player lost (positive = got worse for them)
-    loss = cp_before - cp_after if mover == "White" else cp_after - cp_before
+    # Scores from the mover's point of view
+    pov = chess.WHITE if mover == "White" else chess.BLACK
+    cp_before = before["score"].pov(pov).score(mate_score=10000)
+    cp_after = after["score"].pov(pov).score(mate_score=10000)
+
+    win_before = win_percent(cp_before) # cp/score on move i
+    win_after = win_percent(cp_after) # cp/score on move i+1
+    acc = move_accuracy(win_before, win_after)
+    move_results.append((mover, acc))
 
     print(f"{board.fullmove_number:>3}. {mover:<5} {played:<7} "
           f"eval {format_score(after['score'].white()):>6}  "
-          f"best {best:<7} loss {max(loss, 0):>5} cp")
+          f"win% {win_before:5.1f} -> {win_after:5.1f}  "
+          f"acc {acc:5.1f}  best {best}")
 
     board.push(move)
+
+# 5. Summary
+white_wins = [win_percent(a["score"].white().score(mate_score=10000)) for a in analyses]
+accuracy = game_accuracy(white_wins, move_results)
+
+print()
+for side in ("White", "Black"):
+    print(f"{side} accuracy: {accuracy[side]:.1f}%")

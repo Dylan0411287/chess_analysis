@@ -1,0 +1,19 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2026.12.01"]
+[Round "?"]
+[White "milksh8k3"]
+[Black "TNwertik216111"]
+[Result "1-0"]
+[TimeControl "180+2"]
+[WhiteElo "599"]
+[BlackElo "539"]
+[Termination "milksh8k3 won by checkmate"]
+[ECO "C65"]
+[EndTime "19:18:40 GMT+0000"]
+[Link "https://www.chess.com/game/live/188478780024?username=milksh8k3&move=0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O a6 5. Ba4 Bc5 6. c3 a5 7. d4 exd4 8. cxd4
+Bb4 9. Nc3 Bxc3 10. bxc3 d5 11. Re1 dxe4 12. Bb3 O-O 13. Ng5 e3 14. Rxe3 b5 15.
+h4 a4 16. Bc2 b4 17. h5 Nxh5 18. Qxh5 h6 19. Rg3 f6 20. Bh7+ Kh8 21. Nf7+ Rxf7
+22. Qxf7 bxc3 23. Qxg7# 1-0

@@ -2,4 +2,5 @@
 engine/
 __pycache__/
 games/*
-!games/rosukz_vs_milksh8k3_2023.09.14.pgn
+!games/milksh8k3_vs_TNwertik216111_2026.12.01.pgn
+Chess analyse notes.txt
